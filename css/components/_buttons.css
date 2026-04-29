@@ -1,0 +1,5 @@
+.button1 {
+  font-family: var(--font-primary);
+  font-weight: normal;
+  cursor: pointer;
+}

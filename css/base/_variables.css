@@ -1,0 +1,13 @@
+:root {
+  --darkOrange: #d97d45;
+  --lightOrange: #f2a77a;
+  --lavender: #a180bf;
+  --darkBlue: #5e7da6;
+  --lightBlue: #8aaacf;
+  --carbone: #212121;
+  --bone: #e8e0d5;
+
+  --font-primary: 'StretchPro', sans-serif;
+
+  --nav-height: 80px;
+}

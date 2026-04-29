@@ -1,0 +1,17 @@
+@font-face {
+  font-family: 'StretchPro';
+  src: url('../../media/fonts/StretchPro-Regular.woff2') format('woff2'),
+       url('../../media/fonts/StretchPro-Regular.woff') format('woff'),
+       url('../../media/fonts/StretchPro-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'StretchPro';
+  src: url('../../media/fonts/StretchPro-Bold.woff2') format('woff2'),
+       url('../../media/fonts/StretchPro-Bold.woff') format('woff'),
+       url('../../media/fonts/StretchPro-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}

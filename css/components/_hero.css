@@ -1,0 +1,23 @@
+.hero {
+  text-align: center;
+}
+
+.hero-name {
+  font-family: var(--font-primary);
+  font-weight: bold;
+}
+
+.hero-subtitle {
+  font-family: var(--font-primary);
+  font-weight: normal;
+}
+
+.hero-desc {
+  font-family: var(--font-primary);
+  font-weight: normal;
+}
+
+.hero-compet {
+  font-family: var(--font-primary);
+  font-weight: normal;
+}
