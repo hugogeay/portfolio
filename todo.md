@@ -1,0 +1,1 @@
+- [ ] Faire des lettres qui frémissent et changent de couleurs lorsque je passe la souris sur les boutons dans mon hero, deux couleurs différentes.
