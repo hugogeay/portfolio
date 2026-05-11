@@ -1,13 +1,27 @@
 :root {
+  /* Palette */
   --darkOrange: #d97d45;
   --lightOrange: #f2a77a;
   --lavender: #a180bf;
   --darkBlue: #5e7da6;
   --lightBlue: #8aaacf;
-  --carbone: #212121;
+  --carbone: #141414;
+  --surface: #1d1d1d;
   --bone: #e8e0d5;
+  --bone-muted: rgba(232, 224, 213, 0.45);
+  --bone-faint: rgba(232, 224, 213, 0.08);
 
-  --font-primary: 'StretchPro', sans-serif;
+  /* Fonts */
+  --font-display: 'StretchPro', sans-serif;
+  --font-body: 'Syne', sans-serif;
+  --font-serif: 'Instrument Serif', serif;
 
-  --nav-height: 80px;
+  /* Layout */
+  --nav-height: 72px;
+  --section-pad: 8rem 2.5rem;
+  --gutter: 2.5rem;
+
+  /* Easing */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
 }

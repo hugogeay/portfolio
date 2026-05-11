@@ -3,93 +3,139 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio - Hugo Geay</title>
+    <title>Portfolio — Hugo Geay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/main.css" />
-    <script src="js/main.js"></script>
+    <script src="js/main.js" defer></script>
   </head>
   <body>
+    <div class="grain"></div>
+    <div class="cursor"></div>
+
     <header>
       <nav>
-        <img src="media/images/logo.png" alt="Logo H et G orange" />
+        <img src="media/images/logo.png" alt="Logo HG" />
         <ul class="nav-list">
-          <li class="nav-element">
-            <a href="propos.html" class="nav-link">À propos</a>
-          </li>
-          <li class="nav-element">
-            <a href="projects.html" class="nav-link">projects</a>
-          </li>
-          <li class="nav-element">
-            <a href="parcours.html" class="nav-link">Mon parcours</a>
-          </li>
-          <li class="contact-button nav-element">
-            <a href="php/contact.php" class="nav-link">Me contacter</a>
-          </li>
+          <li class="nav-element"><a href="propos.html" class="nav-link">À propos</a></li>
+          <li class="nav-element"><a href="projects.html" class="nav-link">Projets</a></li>
+          <li class="nav-element"><a href="parcours.html" class="nav-link">Parcours</a></li>
+          <li class="nav-element contact-button"><a href="php/contact.php" class="nav-link">Me contacter</a></li>
         </ul>
       </nav>
     </header>
+
     <main>
       <section class="hero">
-        <div class="hero-subtitle">Développeur Web - Junior - Open to Work</div>
+        <div class="hero-top">
+          <span class="hero-badge">Développeur Web · Junior · Open to Work</span>
+          <span class="hero-location">France</span>
+        </div>
+
         <h1 class="hero-name">
-          Hugo <br />
-          Geay
+          <span class="hero-name-line">Hugo</span>
+          <span class="hero-name-line hero-name-outline">Geay</span>
         </h1>
-        <div id="slogan">Mon slogan trop cool a remplir</div>
-        <div id="hero-locate">Insérer le lieu</div>
-        <div class="hero-desc">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, eaque
-          quia error, aliquid dolorem libero ad non assumenda dicta sequi, aut
-          doloremque. Consequatur, facilis asperiores?
+
+        <div class="hero-bottom">
+          <p class="hero-desc">
+            Passionné par le web, je construis des interfaces modernes, fonctionnelles et mémorables. Toujours en quête d'apprentissage, je cherche à rejoindre une équipe où je peux contribuer et grandir.
+          </p>
+          <div class="hero-actions">
+            <button class="button1">Voir mes projets</button>
+            <button class="button2">Télécharger mon CV</button>
+          </div>
         </div>
-        <button class="button1">Voir mes projets</button>
-        <button class="button1">Télecharger mon CV</button>
-        <br />
-        <span class="hero-compet">JavaScript</span
-        ><span class="hero-compet">PHP</span
-        ><span class="hero-compet">HTML / CSS</span
-        ><span class="hero-compet">SQL</span><span class="hero-compet">GIT</span
-        ><span class="hero-compet">Linux / VM</span>
-      </section>
-      <section class="history">
-        <h2 class="section-title">Mon <em>histoire</em></h2>
-        <p>
-          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cumque,
-          recusandae reprehenderit atque quidem deleniti culpa consequatur quae
-          doloremque distinctio quia adipisci, earum repellat id excepturi
-          impedit omnis rerum numquam non!
-        </p>
-        <div class="history-card">
-          <h2>*Nombre de projet réalisés*</h2>
-        </div>
-        <div class="history-card">
-          <h2>*Nombre de stages réalisés</h2>
+
+        <div class="hero-marquee-wrap">
+          <div class="hero-marquee">
+            <span>JavaScript</span><span class="dot"> · </span>
+            <span>PHP</span><span class="dot"> · </span>
+            <span>HTML / CSS</span><span class="dot"> · </span>
+            <span>SQL</span><span class="dot"> · </span>
+            <span>GIT</span><span class="dot"> · </span>
+            <span>Linux / VM</span><span class="dot"> · </span>
+            <span>JavaScript</span><span class="dot"> · </span>
+            <span>PHP</span><span class="dot"> · </span>
+            <span>HTML / CSS</span><span class="dot"> · </span>
+            <span>SQL</span><span class="dot"> · </span>
+            <span>GIT</span><span class="dot"> · </span>
+            <span>Linux / VM</span><span class="dot"> · </span>
+          </div>
         </div>
       </section>
-      <section class="competences">
-        <h2>Mes <em>compétences</em></h2>
-        <span class="compet-card">
-          <h3 class="compet-title3">Développement Web</h3> </span
-        ><span class="compet-card">
-          <h3 class="compet-title3">Création Numérique</h3> </span
-        ><span class="compet-card">
-          <h3 class="compet-title3">Communication</h3>
-        </span>
+
+      <section class="history reveal">
+        <div class="history-header">
+          <h2 class="section-title">Mon <em>histoire</em></h2>
+          <p class="history-text">
+            Étudiant en BTS SIO option SLAM, je me spécialise dans le développement web et la création numérique. Curieux, rigoureux et créatif, je transforme des idées en expériences digitales percutantes.
+          </p>
+        </div>
+        <div class="history-stats">
+          <div class="history-card">
+            <span class="stat-number" data-count="8">0</span>
+            <span class="stat-label">Projets réalisés</span>
+          </div>
+          <div class="history-card">
+            <span class="stat-number" data-count="2">0</span>
+            <span class="stat-label">Stages complétés</span>
+          </div>
+          <div class="history-card">
+            <span class="stat-number" data-count="2">0</span>
+            <span class="stat-label">Années de formation</span>
+          </div>
+        </div>
       </section>
-      <section class="projects">
-        <h2>Mes <em>projets</em></h2>
-        <span class="projects-subject">
-          <h3>Développement Web</h3>
-          <p>X projets</p>
-        </span>
-        <span class="projects-subject">
-          <h3>Création Numérique</h3>
-          <p>X projets</p>
-        </span>
-        <span class="projects-subject">
-          <h3>Communication</h3>
-          <p>X projets</p>
-        </span>
+
+      <section class="competences reveal">
+        <h2 class="section-title">Mes <em>compétences</em></h2>
+        <div class="compet-grid">
+          <div class="compet-card">
+            <span class="compet-num">01</span>
+            <h3 class="compet-title3">Développement Web</h3>
+            <p>HTML, CSS, JavaScript, PHP, SQL — de la maquette au déploiement.</p>
+          </div>
+          <div class="compet-card">
+            <span class="compet-num">02</span>
+            <h3 class="compet-title3">Création Numérique</h3>
+            <p>UI/UX, motion design, identité visuelle et outils Adobe.</p>
+          </div>
+          <div class="compet-card">
+            <span class="compet-num">03</span>
+            <h3 class="compet-title3">Communication</h3>
+            <p>Rédaction, présentation et documentation technique claire.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects reveal">
+        <h2 class="section-title">Mes <em>projets</em></h2>
+        <div class="projects-grid">
+          <a href="projects.html" class="projects-subject">
+            <span class="projects-arrow">→</span>
+            <h3>Développement Web</h3>
+            <p>3 projets</p>
+          </a>
+          <a href="projects.html" class="projects-subject">
+            <span class="projects-arrow">→</span>
+            <h3>Création Numérique</h3>
+            <p>2 projets</p>
+          </a>
+          <a href="projects.html" class="projects-subject">
+            <span class="projects-arrow">→</span>
+            <h3>Communication</h3>
+            <p>3 projets</p>
+          </a>
+        </div>
       </section>
     </main>
+
+    <footer>
+      <span>© 2025 Hugo Geay</span>
+      <span class="footer-sep">—</span>
+      <a href="php/contact.php">Me contacter</a>
+    </footer>
   </body>
 </html>

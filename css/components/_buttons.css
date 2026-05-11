@@ -1,5 +1,55 @@
-.button1 {
-  font-family: var(--font-primary);
-  font-weight: normal;
+.button1,
+.button2 {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   cursor: pointer;
+  padding: 0.9rem 2.2rem;
+  border-radius: 2px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.25s var(--ease-out-expo), box-shadow 0.25s ease;
+  white-space: nowrap;
+}
+
+.button1 {
+  background-color: var(--darkOrange);
+  color: var(--carbone);
+  border: 1px solid var(--darkOrange);
+}
+
+.button2 {
+  background-color: transparent;
+  color: var(--bone);
+  border: 1px solid rgba(232, 224, 213, 0.22);
+}
+
+.button1:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(217, 125, 69, 0.25);
+}
+
+.button2:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+  border-color: rgba(232, 224, 213, 0.45);
+}
+
+/* Individual letter spans injected by JS */
+.letter {
+  display: inline-block;
+  transition: color 0.15s ease;
+}
+
+@keyframes letterShimmer {
+  0%   { transform: translateY(0) scale(1); }
+  30%  { transform: translateY(-5px) scale(1.05); }
+  65%  { transform: translateY(1px) scale(0.98); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+.letter.shimmer {
+  animation: letterShimmer 0.42s var(--ease-out-expo) forwards;
 }

@@ -4,8 +4,14 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
+  background-color: var(--carbone);
   color: var(--bone);
+  overflow-x: hidden;
 }
 
 a {
@@ -20,4 +26,10 @@ ul {
 img {
   max-width: 100%;
   display: block;
+}
+
+button {
+  border: none;
+  outline: none;
+  background: none;
 }

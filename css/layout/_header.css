@@ -1,31 +1,80 @@
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
 nav {
   display: flex;
-  background-color: var(--carbone);
-  min-width: 100vw;
+  align-items: center;
+  background-color: rgba(20, 20, 20, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--bone-faint);
+  width: 100%;
   height: var(--nav-height);
+  padding: 0 var(--gutter);
 }
 
 nav img {
-  height: 60%;
+  height: 38px;
   width: auto;
   margin-right: auto;
-  margin-left: 20px;
-  align-self: center;
 }
 
 .nav-list {
   display: flex;
-  justify-content: flex-end;
   align-items: center;
-}
-
-.nav-element {
-  margin: 0 2em;
+  gap: 2.5rem;
 }
 
 .nav-link {
-  font-family: var(--font-primary);
-  font-weight: normal;
-  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
+  color: var(--bone-muted);
+  cursor: pointer;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--darkOrange);
+  transition: width 0.35s var(--ease-out-expo);
+}
+
+.nav-link:hover {
+  color: var(--bone);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.contact-button .nav-link {
+  color: var(--bone);
+  border: 1px solid rgba(217, 125, 69, 0.35);
+  padding: 0.45rem 1.15rem;
+  border-radius: 2px;
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.contact-button .nav-link:hover {
+  background-color: var(--darkOrange);
+  border-color: var(--darkOrange);
+  color: var(--carbone);
+}
+
+.contact-button .nav-link::after {
+  display: none;
 }

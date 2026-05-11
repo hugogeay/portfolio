@@ -1,11 +1,170 @@
+/* ── History ─────────────────────────────────────────── */
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 4rem;
+  margin-bottom: 4rem;
+}
+
+.history-text {
+  max-width: 400px;
+  flex-shrink: 0;
+}
+
+.history-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background-color: var(--bone-faint);
+  border: 1px solid var(--bone-faint);
+}
+
 .history-card {
-  font-family: var(--font-primary);
+  background-color: var(--carbone);
+  padding: 3rem 2rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  transition: background-color 0.3s ease;
+}
+
+.history-card:hover {
+  background-color: var(--surface);
+}
+
+.stat-number {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 5.5vw, 6rem);
+  font-weight: bold;
+  color: var(--darkOrange);
+  line-height: 1;
+}
+
+.stat-label {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--bone-muted);
+}
+
+/* ── Competences ─────────────────────────────────────── */
+
+.compet-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background-color: var(--bone-faint);
+  border: 1px solid var(--bone-faint);
+  margin-top: 3.5rem;
 }
 
 .compet-card {
-  font-family: var(--font-primary);
+  background-color: var(--carbone);
+  padding: 2.5rem 2rem 2.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  position: relative;
+  overflow: hidden;
+  cursor: default;
+  transition: background-color 0.3s ease;
+}
+
+.compet-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--darkOrange), var(--lavender));
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.45s var(--ease-out-expo);
+}
+
+.compet-card:hover {
+  background-color: var(--surface);
+}
+
+.compet-card:hover::after {
+  transform: scaleX(1);
+}
+
+.compet-num {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: bold;
+  letter-spacing: 0.18em;
+  color: var(--darkOrange);
+}
+
+.compet-title3 {
+  font-family: var(--font-display);
+  font-weight: bold;
+  color: var(--bone);
+  line-height: 1.1;
+}
+
+.compet-card p {
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+/* ── Projects ────────────────────────────────────────── */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background-color: var(--bone-faint);
+  border: 1px solid var(--bone-faint);
+  margin-top: 3.5rem;
 }
 
 .projects-subject {
-  font-family: var(--font-primary);
+  background-color: var(--carbone);
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.projects-subject:hover {
+  background-color: var(--surface);
+}
+
+.projects-arrow {
+  font-size: 1.5rem;
+  color: var(--darkOrange);
+  display: inline-block;
+  align-self: flex-start;
+  transition: transform 0.35s var(--ease-out-expo);
+}
+
+.projects-subject:hover .projects-arrow {
+  transform: translateX(10px);
+}
+
+.projects-subject h3 {
+  color: var(--bone);
+  transition: color 0.2s ease;
+}
+
+.projects-subject:hover h3 {
+  color: var(--lightOrange);
+}
+
+.projects-subject p {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }

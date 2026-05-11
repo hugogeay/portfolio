@@ -1,11 +1,38 @@
 body {
-  font-family: var(--font-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
 }
 
 h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
   font-weight: bold;
+  line-height: 0.92;
+  letter-spacing: -0.02em;
 }
 
 h1 {
-  font-size: 12vw;
+  font-size: clamp(5rem, 14vw, 17rem);
+}
+
+h2.section-title {
+  font-size: clamp(2.5rem, 5.5vw, 7rem);
+}
+
+h3 {
+  font-size: clamp(1.1rem, 2vw, 1.8rem);
+  line-height: 1.1;
+}
+
+em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--darkOrange);
+}
+
+p {
+  font-family: var(--font-body);
+  font-size: clamp(0.875rem, 1.1vw, 1.05rem);
+  color: var(--bone-muted);
+  line-height: 1.75;
 }
